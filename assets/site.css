@@ -701,3 +701,35 @@ article table td:last-child,
 
 /* Featured profiles (homepage): show each institution's own logo, sized like the listings hub */
 .featured-profiles .country-card > img { width: 92px; height: 48px; object-fit: contain; object-position: left center; }
+
+/* ============================================================
+   Mobile table fit — 29 Nov 2026
+   User report: phone par tables side-slide karke dekhne padte the.
+   Cause: upar wale mobile fallback me min-width: 650px !important tha.
+   Fix: 5 column tak ke tables screen me poori fit honge; 6+ column
+   wale wide tables sirf apne box ke andar halka scroll karenge,
+   poora page kabhi side nahi jayega.
+   ============================================================ */
+@media (max-width: 768px) {
+  .prose table,
+  .rich-article-content table,
+  .table-scroll table,
+  .table-responsive table {
+    min-width: 100% !important;
+    font-size: 0.8rem !important;
+  }
+  article table th,
+  article table td,
+  .prose table th,
+  .prose table td,
+  .rich-article-content table th,
+  .rich-article-content table td {
+    padding: 8px 7px !important;
+  }
+  .rich-article-content table:has(> :is(thead, tbody) > tr > :nth-child(6)),
+  .table-scroll table:has(> :is(thead, tbody) > tr > :nth-child(6)),
+  .table-responsive table:has(> :is(thead, tbody) > tr > :nth-child(6)),
+  .prose table:has(> :is(thead, tbody) > tr > :nth-child(6)) {
+    min-width: 540px !important;
+  }
+}
