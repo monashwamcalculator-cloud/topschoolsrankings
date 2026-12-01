@@ -733,3 +733,6 @@ article table td:last-child,
     min-width: 540px !important;
   }
 }
+
+/* Page-level horizontal-overflow safety net (1 Dec 2026): the page itself must never scroll sideways — wide content stays inside its own scroll container. overflow-x: clip (not hidden) so position: sticky keeps working. */
+html, body { overflow-x: clip; }
