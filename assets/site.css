@@ -201,6 +201,8 @@ button, input, select, textarea { font: inherit; }
 .breadcrumbs i { color: #b0bac8; font-style: normal; }
 .breadcrumbs a:hover { color: var(--blue-700); }
 .breadcrumbs b { font-weight: 650; color: #536177; overflow: hidden; text-overflow: ellipsis; }
+/* 3 Dec 2026: keep non-last crumbs at natural width — on narrow screens the middle crumb's link shrank its span and overflowed onto the next "/" separator, hiding it (measured on the UQ guide at 390px: "Blogs" ended x=97 over the "/" at x=88). The last crumb still truncates. */
+.breadcrumbs span:not(:last-child) { flex-shrink: 0; }
 .page-header { padding: 76px 0 66px; text-align: center; background: linear-gradient(180deg, #f5f9ff 0%, #fbfdff 100%); border-block: 1px solid #e2e9f2; }
 .page-header .eyebrow { justify-content: center; }
 .page-header h1 { margin: 18px auto 18px; color: var(--navy-900); font: 600 clamp(40px, 5.2vw, 66px)/1.06 Georgia, serif; letter-spacing: -.045em; }
