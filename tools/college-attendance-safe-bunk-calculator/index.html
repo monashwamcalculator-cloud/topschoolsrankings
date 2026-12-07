@@ -239,10 +239,20 @@
     <p>Falling below the mandatory limit can lead to severe academic consequences. You may face a <em>"debarred"</em> status, meaning you will not be allowed to sit for your final end-semester examinations. In some cases, medical certificates can grant you a 10% relaxation (bringing the requirement down to 65%), but this is subject to HOD approval.</p>
 
     
+  <h3>My attendance is exactly at the required percentage. Can I miss one class?</h3>
+  <p>No. At exactly the requirement — say 45 of 60 classes for 75.0% — the calculator warns you not to bunk, because a single absence takes you to 45 of 61, which is 73.8%, below the line. The safe-bunk formula only returns a positive number when you are strictly above the requirement.</p>
+  <h3>Should I run this per subject or for the whole semester?</h3>
+  <p>Per subject. The formulas work on one set of totals — classes held and classes attended — and most colleges enforce the minimum in each subject separately, as the worked example notes. A healthy semester average can hide one subject that is already below the line, so run the calculator once per subject with that subject's own totals.</p>
+  <h3>My classes are counted in periods or hours, not sessions. Does it still work?</h3>
+  <p>Yes — the maths is unit-free as long as both numbers use the same unit. If a two-hour lab is logged as two periods, count it as two classes in both the total and the attended figure, the same convention the notes above describe. Mixing units — sessions in one box, hours in the other — is the one way to get a wrong answer.</p>
   <h2>Worked example: how many classes can you miss?</h2>
   <p>The calculator works out how many more classes you can miss before your attendance falls to the required percentage: safe bunks = (classes attended - required % x total classes) / required %, rounded down.</p>
   <table><thead><tr><th>Worked example</th><th>Value</th></tr></thead><tbody><tr><td>Total classes held</td><td>60</td></tr><tr><td>Classes attended</td><td>50</td></tr><tr><td>Your current attendance</td><td>83.3%</td></tr><tr><td>Required attendance</td><td>75%</td></tr><tr><td>Calculation</td><td>(50 - 0.75 x 60) / 0.75 = 6.67, rounded down</td></tr><tr><td>Classes you can safely miss</td><td>6</td></tr></tbody></table>
   <p>The rounding is deliberately cautious - the 7th missed class would drop you below 75%. Remember that attendance is usually calculated per subject, not across the whole semester, and some institutions count labs, tutorials and lectures separately. Being exactly at the line is risky if any class is later marked absent by mistake, so treat the last one or two "safe" bunks as emergency reserves.</p>
+  <h2>A recovery plan in numbers</h2>
+  <p>Suppose you have attended 56 of 80 classes — 70.00% — and your requirement is 75%. The calculator's recovery formula, ⌈(0.75 × 80 − 56) ÷ (1 − 0.75)⌉, says you must attend the next 16 classes in a row. Check it: (56 + 16) ÷ (80 + 16) = 72 ÷ 96 = exactly 75.00%. Now see the cost of one slip: miss a single class during that run and the totals become 56 of 81, and the same formula demands 19 consecutive classes instead — (56 + 19) ÷ (81 + 19) = 75 ÷ 100 = 75.00%. Every missed class during recovery moves the finish line, because the total keeps growing while your attended count stands still.</p>
+  <h2>Why the safe-bunk answer is always rounded down</h2>
+  <p>The bunk formula divides your cushion by the requirement, and the result is rarely a whole number. With 50 of 60 classes attended (83.33%) and an 80% requirement, the raw answer is (50 − 0.80 × 60) ÷ 0.80 = 2.5 classes. You cannot miss half a class, and rounding up would break the rule: after 3 bunks you would stand at 50 of 63 = 79.37%, below 80%. So the calculator floors the answer to 2 — after 2 bunks you are at 50 of 62 = 80.65%, still safe. Whenever the tool's number looks stingy, that rounding is why.</p>
   <h2>Related Tools</h2>
     <h3><a href="/tools/exam-passing-internal-marks-calculator/">Exam Passing & Internal Marks Calculator</a></h3>
     <p>Find out exactly how many marks you need in your final exam to pass.</p>
