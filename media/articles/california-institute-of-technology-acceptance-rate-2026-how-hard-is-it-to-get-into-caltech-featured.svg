@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Caltech admissions guide: 3.8 percent admit rate for the Class of 2029, 971 undergraduates, 3 to 1 student-faculty ratio, SAT or ACT required">
+<rect x="0" y="0" width="1200" height="630" fill="#FAFAF6"/>
+<rect x="0" y="0" width="1200" height="196" fill="#2E7D4F"/>
+<text x="64" y="96" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" letter-spacing="4">CALTECH</text>
+<text x="66" y="148" fill="#dcefe2" font-family="Arial, Helvetica, sans-serif" font-size="27">California Institute of Technology · Pasadena, California</text>
+<rect x="0" y="196" width="1200" height="8" fill="#C9A227"/>
+<text x="64" y="272" fill="#0f2237" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700">Acceptance Rate, Costs &amp; Admissions Guide</text>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="64" y="316" width="248" height="168" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="188" y="392" text-anchor="middle" fill="#2E7D4F" font-size="54" font-weight="700">3.8%</text>
+<text x="188" y="428" text-anchor="middle" fill="#334155" font-size="19">admit rate</text>
+<text x="188" y="456" text-anchor="middle" fill="#64748b" font-size="16">Class of 2029</text>
+<rect x="344" y="316" width="248" height="168" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="468" y="392" text-anchor="middle" fill="#2E7D4F" font-size="54" font-weight="700">971</text>
+<text x="468" y="428" text-anchor="middle" fill="#334155" font-size="19">undergraduates</text>
+<text x="468" y="456" text-anchor="middle" fill="#64748b" font-size="16">in total</text>
+<rect x="624" y="316" width="248" height="168" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="748" y="392" text-anchor="middle" fill="#2E7D4F" font-size="54" font-weight="700">3:1</text>
+<text x="748" y="428" text-anchor="middle" fill="#334155" font-size="19">student–faculty</text>
+<text x="748" y="456" text-anchor="middle" fill="#64748b" font-size="16">ratio</text>
+<rect x="904" y="316" width="232" height="168" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="1020" y="392" text-anchor="middle" fill="#2E7D4F" font-size="44" font-weight="700">SAT/ACT</text>
+<text x="1020" y="428" text-anchor="middle" fill="#334155" font-size="19">test scores</text>
+<text x="1020" y="456" text-anchor="middle" fill="#64748b" font-size="16">required</text>
+</g>
+<text x="64" y="556" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="21">Figures checked against Caltech's own Common Data Set and admissions pages.</text>
+<text x="64" y="592" fill="#C9A227" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">TOP SCHOOLS RANKINGS</text>
+</svg>
