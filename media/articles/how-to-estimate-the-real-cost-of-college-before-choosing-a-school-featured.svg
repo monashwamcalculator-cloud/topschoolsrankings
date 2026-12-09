@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000">
+  <rect width="1500" height="1000" fill="#FAFAF6"/>
+  <rect x="90" y="80" width="1320" height="840" rx="24" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <rect x="90" y="80" width="1320" height="120" rx="24" fill="#2E7D4F"/>
+  <rect x="90" y="140" width="1320" height="60" fill="#2E7D4F"/>
+  <text x="750" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="bold" fill="#ffffff">The Real Cost of College</text>
+  <text x="750" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#4a5568">Sticker price is not what you pay — compare the net price</text>
+
+  <text x="200" y="380" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#0f2237">College A</text>
+  <rect x="200" y="410" width="500" height="52" fill="#C9A227"/>
+  <text x="200" y="500" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#4a5568">Total cost $28,000</text>
+  <rect x="200" y="540" width="550" height="52" fill="#2E7D4F"/>
+  <text x="200" y="630" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#4a5568">Net price $22,000</text>
+
+  <text x="850" y="380" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#0f2237">College B</text>
+  <rect x="850" y="410" width="460" height="52" fill="#C9A227" opacity="0.55"/>
+  <text x="850" y="500" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#4a5568">Total cost $37,000</text>
+  <rect x="850" y="540" width="500" height="52" fill="#2E7D4F"/>
+  <text x="850" y="630" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#4a5568">Net price $20,000</text>
+
+  <rect x="200" y="700" width="1110" height="3" fill="#e2e8f0"/>
+  <text x="750" y="790" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#0f2237">Higher tuition, lower net price: College B costs <tspan font-weight="bold" fill="#2E7D4F">$2,000 less</tspan> a year</text>
+  <text x="750" y="845" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#718096">Worked example from the guide — hypothetical figures, not quoted fees</text>
+</svg>
