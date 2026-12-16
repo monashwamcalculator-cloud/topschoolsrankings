@@ -37,6 +37,63 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://topschoolsrankings.com/tools/ib-to-gpa-converter/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What IB score do Ivy League applicants typically have?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ivy League universities don't publish minimum IB requirements, but competitive applicants typically score 38–42+ total points with several 7s in Higher Level subjects. The IB diploma is just one part of a all-round review that includes essays, activities, and recommendations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do US colleges view IB and AP as equally rigorous?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "US colleges view IB and AP as equally rigorous. The IB Diploma's all-round structure (six subjects plus TOK, EE, and CAS) can be advantageous because it demonstrates breadth. Many colleges give more credit for IB HL scores of 6–7 than for AP scores of 4–5."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is IB scoring different from GPA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IB uses a 1–7 scale per subject (42 max from six subjects) plus up to 3 points from TOK and the Extended Essay, for a 45-point maximum. GPA uses a 4.0 scale averaged across all courses. IB is criterion-referenced (absolute standards), while GPA can be norm-referenced."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I fill in both fields?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The diploma total wins. The converter checks the total first: enter a total of 36 alongside an average of 6.0 and it converts the total — 36 ÷ 45 × 4 = 3.20 — not the average, which would have given 3.43. If you want the average converted instead, clear the total field."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My total is outside 1–45. What does the converter do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It ignores the invalid total and falls back to the average-subject field, if you have filled that in. A total of 50 cannot occur in the diploma, so rather than converting a figure that cannot exist, the converter uses your subject average. With neither field holding a valid value, there is nothing to convert."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a 24-point diploma convert to only 2.13?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because the method is purely proportional: 24 ÷ 45 × 4 = 2.13. The pass mark sits at 24 of 45 — just over halfway up the points scale — so a proportional conversion lands it just over halfway up the GPA scale too. Universities do not read a passing diploma that way, which is the central limit the section below explains."
+      }
+    }
+  ]
+}
+</script>
 </head><body>
   <div class="evidence-bar"><div class="site-container evidence-bar-inner"><span>Independent education research</span><span>Sources shown · Dates checked · Corrections welcomed</span></div></div>
   <header class="site-header"><div class="site-container header-inner">
@@ -83,7 +140,19 @@
     }
     document.getElementById("ib_total").addEventListener("input", updateIb);
     document.getElementById("ib_avg").addEventListener("input", updateIb);
-  </script><p>The International Baccalaureate (IB) Diploma uses a 1–7 scale per subject with a maximum of 45 total points, while US colleges use a 4.0 GPA scale. If you're an IB student applying to American universities, knowing your approximate GPA equivalent helps you understand where you stand competitively.</p><p>This IB to GPA Converter estimates an approximate US GPA from either your IB diploma total (out of 45) or your average subject grade (1–7). It's useful for rough comparison with US applicants, but remember that US colleges evaluate IB students as a whole.</p><h2>How to use this converter</h2><ul><li>Choose input type — enter either your total IB diploma points or your average subject grade.</li><li>Enter your score — for diploma total, enter 1–45; for subject average, enter 1.0–7.0.</li><li>Click &quot;Convert to GPA&quot; to see the approximate US 4.0-scale equivalent.</li></ul><p>Estimate an approximate US GPA (4.0 scale) from your IB diploma total or average subject grade. US colleges evaluate IB as a whole — use this for rough comparison only.</p><h2>Understanding your results</h2><p>An IB total of 38–45 points generally corresponds to a GPA of 3.8–4.0, placing you competitively for top US universities. A score of 30–37 is roughly equivalent to 3.3–3.7, which is strong for most universities. Below 30 points translates to approximately 2.5–3.2 GPA.</p><p>Keep in mind that US colleges value the rigor of the IB curriculum — they understand that a 6 in IB Higher Level Physics represents advanced work. Many universities grant college credit for strong IB scores (typically 6–7 in HL subjects).</p><h2>Frequently asked questions</h2><p>Ivy League universities don't publish minimum IB requirements, but competitive applicants typically score 38–42+ total points with several 7s in Higher Level subjects. The IB diploma is just one part of a all-round review that includes essays, activities, and recommendations.</p><p>US colleges view IB and AP as equally rigorous. The IB Diploma's all-round structure (six subjects plus TOK, EE, and CAS) can be advantageous because it demonstrates breadth. Many colleges give more credit for IB HL scores of 6–7 than for AP scores of 4–5.</p><p>IB uses a 1–7 scale per subject (42 max from six subjects) plus up to 3 points from TOK and the Extended Essay, for a 45-point maximum. GPA uses a 4.0 scale averaged across all courses. IB is criterion-referenced (absolute standards), while GPA can be norm-referenced.</p><p>What happens if I fill in both fields? The diploma total wins. The converter checks the total first: enter a total of 36 alongside an average of 6.0 and it converts the total — 36 ÷ 45 × 4 = 3.20 — not the average, which would have given 3.43. If you want the average converted instead, clear the total field.</p><p>My total is outside 1–45. What does the converter do? It ignores the invalid total and falls back to the average-subject field, if you have filled that in. A total of 50 cannot occur in the diploma, so rather than converting a figure that cannot exist, the converter uses your subject average. With neither field holding a valid value, there is nothing to convert.</p><p>Why does a 24-point diploma convert to only 2.13? Because the method is purely proportional: 24 ÷ 45 × 4 = 2.13. The pass mark sits at 24 of 45 — just over halfway up the points scale — so a proportional conversion lands it just over halfway up the GPA scale too. Universities do not read a passing diploma that way, which is the central limit the section below explains.</p>
+  </script><p>The International Baccalaureate (IB) Diploma uses a 1–7 scale per subject with a maximum of 45 total points, while US colleges use a 4.0 GPA scale. If you're an IB student applying to American universities, knowing your approximate GPA equivalent helps you understand where you stand competitively.</p><p>This IB to GPA Converter estimates an approximate US GPA from either your IB diploma total (out of 45) or your average subject grade (1–7). It's useful for rough comparison with US applicants, but remember that US colleges evaluate IB students as a whole.</p><h2>How to use this converter</h2><ul><li>Choose input type — enter either your total IB diploma points or your average subject grade.</li><li>Enter your score — for diploma total, enter 1–45; for subject average, enter 1.0–7.0.</li><li>Click &quot;Convert to GPA&quot; to see the approximate US 4.0-scale equivalent.</li></ul><p>Estimate an approximate US GPA (4.0 scale) from your IB diploma total or average subject grade. US colleges evaluate IB as a whole — use this for rough comparison only.</p><h2>Understanding your results</h2><p>An IB total of 38–45 points generally corresponds to a GPA of 3.8–4.0, placing you competitively for top US universities. A score of 30–37 is roughly equivalent to 3.3–3.7, which is strong for most universities. Below 30 points translates to approximately 2.5–3.2 GPA.</p><p>Keep in mind that US colleges value the rigor of the IB curriculum — they understand that a 6 in IB Higher Level Physics represents advanced work. Many universities grant college credit for strong IB scores (typically 6–7 in HL subjects).</p><h2>Frequently asked questions</h2>
+  <h3>What IB score do Ivy League applicants typically have?</h3>
+  <p>Ivy League universities don't publish minimum IB requirements, but competitive applicants typically score 38–42+ total points with several 7s in Higher Level subjects. The IB diploma is just one part of a all-round review that includes essays, activities, and recommendations.</p>
+  <h3>Do US colleges view IB and AP as equally rigorous?</h3>
+  <p>US colleges view IB and AP as equally rigorous. The IB Diploma's all-round structure (six subjects plus TOK, EE, and CAS) can be advantageous because it demonstrates breadth. Many colleges give more credit for IB HL scores of 6–7 than for AP scores of 4–5.</p>
+  <h3>How is IB scoring different from GPA?</h3>
+  <p>IB uses a 1–7 scale per subject (42 max from six subjects) plus up to 3 points from TOK and the Extended Essay, for a 45-point maximum. GPA uses a 4.0 scale averaged across all courses. IB is criterion-referenced (absolute standards), while GPA can be norm-referenced.</p>
+  <h3>What happens if I fill in both fields?</h3>
+  <p>The diploma total wins. The converter checks the total first: enter a total of 36 alongside an average of 6.0 and it converts the total — 36 ÷ 45 × 4 = 3.20 — not the average, which would have given 3.43. If you want the average converted instead, clear the total field.</p>
+  <h3>My total is outside 1–45. What does the converter do?</h3>
+  <p>It ignores the invalid total and falls back to the average-subject field, if you have filled that in. A total of 50 cannot occur in the diploma, so rather than converting a figure that cannot exist, the converter uses your subject average. With neither field holding a valid value, there is nothing to convert.</p>
+  <h3>Why does a 24-point diploma convert to only 2.13?</h3>
+  <p>Because the method is purely proportional: 24 ÷ 45 × 4 = 2.13. The pass mark sits at 24 of 45 — just over halfway up the points scale — so a proportional conversion lands it just over halfway up the GPA scale too. Universities do not read a passing diploma that way, which is the central limit the section below explains.</p>
   <h2>How this IB to GPA converter works - and its limits</h2>
   <p>There is <strong>no official IB-to-GPA conversion</strong>. US universities that admit IB students usually convert <em>subject by subject</em> using their own scales, or assess the diploma as a whole. This converter uses one transparent method so you can reproduce every result: it treats your score as a proportion of the maximum - GPA = (IB total / 45) x 4, or (average subject grade / 7) x 4. Anchor values from the same formula:</p>
   <table><thead><tr><th>IB diploma total</th><th>Estimated US GPA (this method)</th></tr></thead><tbody><tr><td>45</td><td>4.00</td></tr><tr><td>40</td><td>3.56</td></tr><tr><td>38</td><td>3.38</td></tr><tr><td>35</td><td>3.11</td></tr><tr><td>30</td><td>2.67</td></tr><tr><td>25</td><td>2.22</td></tr><tr><td>24 (minimum diploma total)</td><td>2.13</td></tr><tr><td>20</td><td>1.78</td></tr></tbody></table>
