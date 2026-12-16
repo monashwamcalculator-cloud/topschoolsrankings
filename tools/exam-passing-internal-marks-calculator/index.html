@@ -66,7 +66,7 @@
       "name": "Can I still fail even if I reach the target marks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Warning: Always check your specific university rulebook. Many universities (especially engineering colleges under AICTE) have a \"Double Passing\" rule . This means you must achieve 40% overall AND a minimum of 40% strictly in the final external exam. For a 70-mark paper, this means you MUST score at least 28 marks regardless of how high your internal marks are. If you score 10/70, you will fail, even if you had 30/30 in internals."
+        "text": "Warning: Always check your specific university rulebook. Many universities (especially engineering colleges under AICTE) have a \"Double Passing\" rule. This means you must achieve 40% overall AND a minimum of 40% strictly in the final external exam. For a 70-mark paper, this means you MUST score at least 28 marks regardless of how high your internal marks are. If you score 10/70, you will fail, even if you had 30/30 in internals."
       }
     },
     {
@@ -75,6 +75,30 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you have zero internal marks, you have to rely entirely on the final exam. If the passing mark is 40, you must score 40/70 in the final exam (which is a very difficult 57%)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my internal marks have already passed me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Then the calculator's answer is 0 — you have already secured the pass. If the target is 30% of a 100-mark course (30 marks) and your internals already total 31, the marks still needed come out negative, and the tool reports that the pass is secured on internals alone. The final paper then decides your grade, not whether you pass."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a target be impossible before I even sit the exam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. If the marks you still need exceed the whole final paper, no score can rescue the target: with a 60% target on a 100-mark course, internals of 10 and a final paper worth 45, you need 50 marks from a 45-mark paper. The calculator reports the target as impossible and shows your maximum possible result instead — (10 + 45) ÷ 100 = 55%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My split is 25 internal and 75 external, not 50/50. Does the tool still work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — the formula only uses the course total, your internal marks and the final paper's total, so any split works. With a 40% target on a 100-mark course, internals of 12 out of 25 and a final paper out of 75, you need 40 − 12 = 28 marks, which is 37.3% of the paper you are about to sit."
       }
     }
   ]
