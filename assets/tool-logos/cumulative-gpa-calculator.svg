@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cumulative GPA Calculator logo">
-<title>Cumulative GPA Calculator logo</title>
-<rect x="2" y="2" width="60" height="60" rx="15" fill="#0B2140"/>
-<rect x="5.5" y="5.5" width="53" height="53" rx="12" fill="none" stroke="#F7F1DF" stroke-opacity=".16" stroke-width="1.4"/>
-<path d="M32 8.5l3.2 3.2L32 14.9l-3.2-3.2z" fill="#E6AD3A"/>
-<g fill="none" stroke="#F7F1DF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
-<path d="M32 17l15 7-15 7-15-7z"/><path d="M18 32l14 6 14-6M18 40l14 6 14-6"/><path d="M45 40h3v-3h3v3h3v3h-3v3h-3v-3h-3z" fill="#E6AD3A" stroke="none"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cumulative Gpa Calculator logo">
+<title>Cumulative Gpa Calculator logo</title>
+<defs><clipPath id="c"><path d="M21 4h22l17 17v22L43 60H21L4 43V21z"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="64" height="64" fill="#3B2E6B"/><circle cx="32" cy="32" r="21" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="6"/></g>
+<path d="M32 6.5l2.6 2.6L32 11.7l-2.6-2.6z" fill="#E9B44C"/>
+<g fill="none" stroke="#FBF6E9" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="M32 17l15 7-15 7-15-7z"/><path d="M18 32l14 6 14-6M18 40l14 6 14-6"/><path d="M45 40h3v-3h3v3h3v3h-3v3h-3v-3h-3z" fill="#E9B44C" stroke="none"/></g>
 </svg>

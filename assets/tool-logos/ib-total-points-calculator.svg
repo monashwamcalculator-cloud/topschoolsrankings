@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="IB Total Points Calculator logo">
-<title>IB Total Points Calculator logo</title>
-<rect x="2" y="2" width="60" height="60" rx="15" fill="#0B2140"/>
-<rect x="5.5" y="5.5" width="53" height="53" rx="12" fill="none" stroke="#F7F1DF" stroke-opacity=".16" stroke-width="1.4"/>
-<path d="M32 8.5l3.2 3.2L32 14.9l-3.2-3.2z" fill="#E6AD3A"/>
-<g fill="none" stroke="#F7F1DF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
-<path d="M32 16l15 8v16l-15 8-15-8V24z"/><path d="M32 26v12M26 32h12" stroke="#E6AD3A" stroke-width="3.1"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ib Total Points Calculator logo">
+<title>Ib Total Points Calculator logo</title>
+<defs><clipPath id="c"><path d="M32 3l25 14v30L32 61 7 47V17z"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="64" height="64" fill="#7C2D12"/><circle cx="32" cy="32" r="21" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="6"/></g>
+<path d="M32 6.5l2.6 2.6L32 11.7l-2.6-2.6z" fill="#E9B44C"/>
+<g fill="none" stroke="#FBF6E9" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="M32 16l15 8v16l-15 8-15-8V24z"/><path d="M32 26v12M26 32h12" stroke="#E9B44C" stroke-width="3.2"/></g>
 </svg>

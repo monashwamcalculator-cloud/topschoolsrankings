@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ACT to SAT Converter logo">
-<title>ACT to SAT Converter logo</title>
-<rect x="2" y="2" width="60" height="60" rx="15" fill="#0B2140"/>
-<rect x="5.5" y="5.5" width="53" height="53" rx="12" fill="none" stroke="#F7F1DF" stroke-opacity=".16" stroke-width="1.4"/>
-<path d="M32 8.5l3.2 3.2L32 14.9l-3.2-3.2z" fill="#E6AD3A"/>
-<g fill="none" stroke="#F7F1DF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="23" cy="25" r="5"/><circle cx="23" cy="41" r="5"/><circle cx="23" cy="25" r="2" fill="#E6AD3A" stroke="none"/><path d="M38 45l9-20 5 3-9 20-7 2z"/><path d="M43 31l5 3" stroke="#E6AD3A" stroke-width="3.1"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Act To Sat Converter logo">
+<title>Act To Sat Converter logo</title>
+<defs><clipPath id="c"><path d="M5 18a6 6 0 0 1 6-6h42a6 6 0 0 1 6 6v8a7 7 0 0 0 0 14v6a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6v-6a7 7 0 0 0 0-14z"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="64" height="64" fill="#334155"/><path d="M-5 45L45-5h24L19 69H-5z" fill="#fff" fill-opacity=".10"/></g>
+<path d="M32 6.5l2.6 2.6L32 11.7l-2.6-2.6z" fill="#E9B44C"/>
+<g fill="none" stroke="#FBF6E9" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="23" cy="25" r="5"/><circle cx="23" cy="41" r="5"/><circle cx="23" cy="25" r="2" fill="#E9B44C" stroke="none"/><path d="M38 45l9-20 5 3-9 20-7 2z"/><path d="M43 31l5 3" stroke="#E9B44C" stroke-width="3.2"/></g>
 </svg>
