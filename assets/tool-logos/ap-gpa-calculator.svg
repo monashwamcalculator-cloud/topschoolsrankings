@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AP GPA Calculator logo">
-<title>AP GPA Calculator logo</title>
-<rect x="2" y="2" width="60" height="60" rx="15" fill="#0B2140"/>
-<rect x="5.5" y="5.5" width="53" height="53" rx="12" fill="none" stroke="#F7F1DF" stroke-opacity=".16" stroke-width="1.4"/>
-<path d="M32 8.5l3.2 3.2L32 14.9l-3.2-3.2z" fill="#E6AD3A"/>
-<g fill="none" stroke="#F7F1DF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="32" cy="38" r="11"/><path d="M25 29l-6-13h9l4 8 4-8h9l-6 13"/><path d="M32 32l1.9 3.9 4.3.6-3.1 3 .7 4.3-3.8-2-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="#E6AD3A" stroke="none"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ap Gpa Calculator logo">
+<title>Ap Gpa Calculator logo</title>
+<defs><clipPath id="c"><circle cx="32" cy="32" r="29"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="64" height="64" fill="#713F12"/><path d="M10 14h8M14 10v8" stroke="#fff" stroke-opacity=".18" stroke-width="2.4"/><path d="M46 14h8M50 10v8" stroke="#fff" stroke-opacity=".18" stroke-width="2.4"/><path d="M10 50h8M14 46v8" stroke="#fff" stroke-opacity=".18" stroke-width="2.4"/><path d="M46 50h8M50 46v8" stroke="#fff" stroke-opacity=".18" stroke-width="2.4"/></g>
+<path d="M32 6.5l2.6 2.6L32 11.7l-2.6-2.6z" fill="#E9B44C"/>
+<g fill="none" stroke="#FBF6E9" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="38" r="11"/><path d="M25 29l-6-13h9l4 8 4-8h9l-6 13"/><path d="M32 32l1.9 3.9 4.3.6-3.1 3 .7 4.3-3.8-2-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="#E9B44C" stroke="none"/></g>
 </svg>

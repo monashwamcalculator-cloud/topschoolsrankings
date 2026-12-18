@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="University Cost Calculator logo">
 <title>University Cost Calculator logo</title>
-<rect x="2" y="2" width="60" height="60" rx="15" fill="#0B2140"/>
-<rect x="5.5" y="5.5" width="53" height="53" rx="12" fill="none" stroke="#F7F1DF" stroke-opacity=".16" stroke-width="1.4"/>
-<path d="M32 8.5l3.2 3.2L32 14.9l-3.2-3.2z" fill="#E6AD3A"/>
-<g fill="none" stroke="#F7F1DF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
-<path d="M14 24l18-8 18 8M18 24v18M26 24v18M38 24v18M46 24v18M13 47h38"/><path d="M44 38a7 7 0 1 0 7 7 7 7 0 0 0-7-7z" fill="#E6AD3A" stroke="none"/><path d="M44 41.5v7M41.7 43.4h3.8a1.8 1.8 0 0 1 0 3.6h-2.8a1.8 1.8 0 0 0 0 3.6h3.8" stroke="#0B2140" stroke-width="1.8"/>
-</g>
-</svg>
+<defs><clipPath id="c"><circle cx="32" cy="32" r="29"/><circle cx="32" cy="32" r="23" fill="none" stroke="#FBF6E9" stroke-opacity=".35" stroke-width="2" stroke-dasharray="3 4"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="64" height="64" fill="#0B2140"/><path d="M32 32L66.0 32.0" stroke="#fff" stroke-opacity=".10" stroke-width="7"/><path d="M32 32L56.1 56.0" stroke="#fff" stroke-opacity=".10" stroke-width="7"/><path d="M32 32L32.0 66.0" stroke="#fff" stroke-opacity=".10" stroke-width="7"/><path d="M32 32L8.0 56.1" stroke="#fff" stroke-opacity=".10" stroke-width="7"/><path d="M32 32L-2.0 32.1" stroke="#fff" stroke-opacity=".10" stroke-width="7"/><path d="M32 32L7.9 8.0" stroke="#fff" stroke-opacity=".10" stroke-width="7"/><path d="M32 32L31.9 -2.0" stroke="#fff" stroke-opacity=".10" stroke-width="7"/><path d="M32 32L56.0 7.9" stroke="#fff" stroke-opacity=".10" stroke-width="7"/></g>
+<path d="M32 6.5l2.6 2.6L32 11.7l-2.6-2.6z" fill="#E9B44C"/>
+<g fill="none" stroke="#FBF6E9" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 24l18-8 18 8M18 24v18M26 24v18M38 24v18M46 24v18M13 47h38"/><path d="M44 38a7 7 0 1 0 7 7 7 7 0 0 0-7-7z" fill="#E9B44C" stroke="none"/><path d="M44 41.5v7M41.7 43.4h3.8a1.8 1.8 0 0 1 0 3.6h-2.8a1.8 1.8 0 0 0 0 3.6h3.8" stroke="#0B2140" stroke-width="1.8"/></g>
+<circle cx="32" cy="32" r="23" fill="none" stroke="#FBF6E9" stroke-opacity=".4" stroke-width="2" stroke-dasharray="3 4"/></svg>
