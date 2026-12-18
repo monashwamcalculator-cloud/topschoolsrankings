@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Duolingo to IELTS Converter logo">
+<title>Duolingo to IELTS Converter logo</title>
+<rect x="2" y="2" width="60" height="60" rx="15" fill="#0B2140"/>
+<rect x="5.5" y="5.5" width="53" height="53" rx="12" fill="none" stroke="#F7F1DF" stroke-opacity=".16" stroke-width="1.4"/>
+<path d="M32 8.5l3.2 3.2L32 14.9l-3.2-3.2z" fill="#E6AD3A"/>
+<g fill="none" stroke="#F7F1DF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16 20h24v17H27l-8 7v-7h-3z"/><circle cx="24" cy="28" r="2.2" fill="#E6AD3A" stroke="none"/><circle cx="32" cy="28" r="2.2" fill="#E6AD3A" stroke="none"/><path d="M45 24a8 8 0 0 1 0 12M49 20a13 13 0 0 1 0 20" stroke="#E6AD3A" stroke-width="2.7"/>
+</g>
+</svg>

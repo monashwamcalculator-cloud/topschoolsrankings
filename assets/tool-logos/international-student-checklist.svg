@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="International Student Checklist logo">
+<title>International Student Checklist logo</title>
+<rect x="2" y="2" width="60" height="60" rx="15" fill="#0B2140"/>
+<rect x="5.5" y="5.5" width="53" height="53" rx="12" fill="none" stroke="#F7F1DF" stroke-opacity=".16" stroke-width="1.4"/>
+<path d="M32 8.5l3.2 3.2L32 14.9l-3.2-3.2z" fill="#E6AD3A"/>
+<g fill="none" stroke="#F7F1DF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<rect x="20" y="16" width="24" height="34" rx="4"/><rect x="27" y="13" width="10" height="7" rx="2" fill="#0B2140"/><path d="M25 29l3 3 5-6" stroke="#E6AD3A" stroke-width="2.7"/><path d="M37 29h4M25 40h16M25 46h10"/>
+</g>
+</svg>
