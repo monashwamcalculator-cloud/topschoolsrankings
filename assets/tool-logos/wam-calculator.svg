@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WAM Calculator logo">
+<title>WAM Calculator logo</title>
+<rect x="2" y="2" width="60" height="60" rx="15" fill="#0B2140"/>
+<rect x="5.5" y="5.5" width="53" height="53" rx="12" fill="none" stroke="#F7F1DF" stroke-opacity=".16" stroke-width="1.4"/>
+<path d="M32 8.5l3.2 3.2L32 14.9l-3.2-3.2z" fill="#E6AD3A"/>
+<g fill="none" stroke="#F7F1DF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M32 17v28M22 49h20M18 22h28"/><circle cx="32" cy="17" r="2.8" fill="#E6AD3A" stroke="none"/><path d="M18 22l-5 10h10zM46 22l-5 10h10z"/><path d="M11 36a7 4 0 0 0 14 0M39 36a7 4 0 0 0 14 0"/>
+</g>
+</svg>

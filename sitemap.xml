@@ -434,7 +434,8 @@
     <loc>https://topschoolsrankings.com/top-100-schools-in-australia/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url><url>
+  </url>
+<url>
     <loc>https://topschoolsrankings.com/top-50-schools-in-sydney/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1519,4 +1520,6 @@
   </url>
 <url>
     <loc>https://topschoolsrankings.com/top-10-universities-in-japan/</loc>
-  </url><url><loc>https://topschoolsrankings.com/top-10-universities-in-south-korea/</loc><lastmod>2026-12-17</lastmod></url><url><loc>https://topschoolsrankings.com/top-10-universities-in-china/</loc><lastmod>2026-12-18</lastmod></url></urlset>
+  </url>
+<url><loc>https://topschoolsrankings.com/top-10-universities-in-south-korea/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://topschoolsrankings.com/top-10-universities-in-china/</loc><lastmod>2026-12-18</lastmod></url></urlset>

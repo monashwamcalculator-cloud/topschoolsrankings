@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cost of Living Comparison logo">
+<title>Cost of Living Comparison logo</title>
+<rect x="2" y="2" width="60" height="60" rx="15" fill="#0B2140"/>
+<rect x="5.5" y="5.5" width="53" height="53" rx="12" fill="none" stroke="#F7F1DF" stroke-opacity=".16" stroke-width="1.4"/>
+<path d="M32 8.5l3.2 3.2L32 14.9l-3.2-3.2z" fill="#E6AD3A"/>
+<g fill="none" stroke="#F7F1DF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 28h30l-4 19H21z"/><path d="M24 28l8-11 8 11M25 35v7M32 35v7M39 35v7"/><circle cx="32" cy="17" r="2.6" fill="#E6AD3A" stroke="none"/>
+</g>
+</svg>
