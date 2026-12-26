@@ -87,6 +87,7 @@
 /update_headers.py /404.html 301
 /update_uk.py /404.html 301
 /update_vet_html.py /404.html 301
+/vercel.json /404.html 301
 /where-is-columbia-university-in-nyc-the-ultimate-2026-location-campus-guide.md /404.html 301
 # Bing fixes 25 Dec 2026: dead URLs + www canonical
 /university-of-oxford-admissions/ /university-of-oxford-admissions-guide-2026-international-students/ 301
